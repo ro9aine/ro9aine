@@ -59,7 +59,7 @@ Here are some things you may find on my GitHub:
 
 ---
 
-## Codeforces
+## 📊 Codeforces
 ![Codeforces Stats](https://codeforces-readme-stats.vercel.app/api/card?username=ro9aine)
 
 ---
