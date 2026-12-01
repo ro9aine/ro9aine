@@ -59,6 +59,11 @@ Here are some things you may find on my GitHub:
 
 ---
 
+## Codeforces
+![Codeforces Stats](https://codeforces-readme-stats.vercel.app/api/card?username=redheadphone)
+
+---
+
 ## 🤝 Collaboration
 
 I'm open to:
